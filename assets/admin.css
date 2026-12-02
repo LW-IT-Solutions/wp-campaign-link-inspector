@@ -212,3 +212,6 @@
 }
 @keyframes cpli-draw { to { stroke-dashoffset: 0; } }
 @keyframes cpli-scan { 0% { transform: translateX(-46px); } 60% { transform: translateX(4px); } 100% { transform: translateX(0); } }
+
+/* 0.3.1: one column width for the boxes above the report, so their right edges line up. */
+.cpli-facts, .cpli-scope, .cpli-empty, .cpli-success, .cpli-history { box-sizing: border-box; max-width: 760px; }

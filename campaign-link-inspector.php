@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Campaign Link Inspector
  * Description: Inspect campaign links in WordPress posts and pages without visitor tracking or external requests.
- * Version: 0.3.0
+ * Version: 0.3.1
  * Requires at least: 6.2
  * Requires PHP: 7.4
  * Author: LW IT Solutions
@@ -17,7 +17,7 @@
 if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
-define( 'CPLI_VERSION', '0.3.0' );
+define( 'CPLI_VERSION', '0.3.1' );
 require_once __DIR__ . '/includes/class-cpli-inspector.php';
 
 add_action( 'admin_menu', 'cpli_admin_menu' );
